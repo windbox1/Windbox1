@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm James 👋
 
-<!--
-**windbox1/Windbox1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm a Full-Stack Software Developer from Nigeria passionate about building secure, scalable, and user-friendly software solutions.
 
-Here are some ideas to get you started:
+Currently, I'm building **SwiftMint**, a modern fintech platform designed to simplify digital payments and cryptocurrency transactions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+- JavaScript
+- React
+- Python
+- PHP
+- MySQL
+- REST APIs
+- HTML & CSS
+- Tailwind CSS
+
+## 🌱 Currently Learning
+- Advanced Backend Development
+- Cloud Computing
+- Mobile App Development
+- FinTech Architecture
+
+## 📌 Featured Projects
+- 🚀 SwiftMint – FinTech Wallet Platform
+- 💊 Pharmacy Inventory Management System
+
+## 📫 Connect With Me
+📧 Email: jameswsarz@gmail.com
