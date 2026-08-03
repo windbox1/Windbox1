@@ -6,9 +6,11 @@ I'm a Full-Stack Software Developer from Nigeria passionate about building secur
 Currently, I'm building **SwiftMint**, a modern fintech platform designed to simplify digital payments and cryptocurrency transactions.
 
 ##  Tech Stack
-- JavaScript
-- React
-- Python
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 - PHP
 - MySQL
 - REST APIs
