@@ -1,11 +1,11 @@
-# Hi, I'm James 👋
+# Hi, I'm James 
 
-## 🚀 About Me
+## About Me
 I'm a Full-Stack Software Developer from Nigeria passionate about building secure, scalable, and user-friendly software solutions.
 
 Currently, I'm building **SwiftMint**, a modern fintech platform designed to simplify digital payments and cryptocurrency transactions.
 
-## 💻 Tech Stack
+##  Tech Stack
 - JavaScript
 - React
 - Python
@@ -15,15 +15,15 @@ Currently, I'm building **SwiftMint**, a modern fintech platform designed to sim
 - HTML & CSS
 - Tailwind CSS
 
-## 🌱 Currently Learning
+##  Currently Learning
 - Advanced Backend Development
 - Cloud Computing
 - Mobile App Development
 - FinTech Architecture
 
-## 📌 Featured Projects
-- 🚀 SwiftMint – FinTech Wallet Platform
-- 💊 Pharmacy Inventory Management System
+##  Featured Projects
+-  SwiftMint – FinTech Wallet Platform
+-  Pharmacy Inventory Management System
 
-## 📫 Connect With Me
+##  Connect With Me
 📧 Email: jameswsarz@gmail.com
