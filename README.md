@@ -3,7 +3,7 @@
 ## About Me
 I'm a Full-Stack Software Developer from Nigeria passionate about building secure, scalable, and user-friendly software solutions.
 
-Currently, I'm building **SwiftMint**, a modern fintech platform designed to simplify digital payments and cryptocurrency transactions.
+Currently building SwiftMint — a secure fintech platform enabling digital payments, crypto wallets, and financial services across Africa.
 
 ##  Tech Stack
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
