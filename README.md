@@ -1,9 +1,9 @@
 # Hi, I'm James 
 
 ## About Me
-I'm a Full-Stack Software Developer from Nigeria passionate about building secure, scalable, and user-friendly software solutions.
+I'm a full-stack software developer based in Nigeria. I build web applications and business systems with React, JavaScript, Python, and SQL, with a focus on inventory, point-of-sale, and workflow automation.
 
-Currently building SwiftMint — a secure fintech platform enabling digital payments, crypto wallets, and financial services across Africa.
+I'm also a co-founder of SwiftMint, where I'm building tools for digital payments and crypto wallets across Africa.
 
 ##  Tech Stack
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
@@ -28,4 +28,6 @@ Currently building SwiftMint — a secure fintech platform enabling digital paym
 -  Pharmacy Inventory Management System
 
 ##  Connect With Me
+[Connect with me on LinkedIn](https://www.linkedin.com/in/james-bassey-262601431/)
+
 📧 Email: jameswsarz@gmail.com
