@@ -23,9 +23,14 @@ I'm also a co-founder of SwiftMint, where I'm building tools for digital payment
 - Mobile App Development
 - FinTech Architecture
 
-##  Featured Projects
--  SwiftMint – FinTech Wallet Platform
--  Pharmacy Inventory Management System
+## Featured Projects
+
+- **SwiftMint** · Co-building a digital wallet for naira and cryptocurrency, with tools for payments and conversion.
+- **Furniture Manufacturing ERP** · A cloud-connected Windows application for production planning, inventory, point of sale, and bills of materials. Private client project.
+- **[Bidzy Inventory](https://github.com/windbox1/bidzy-inventory-downloads)** · A Windows inventory application for an electronics retailer.
+- **Pharmacy Inventory Management System** · An inventory system for tracking pharmacy products and stock.
+- **[Beauty & Wellness by Tumzy](https://beauty-wellness-by-tumzy.vercel.app/)** · An online product catalogue with WhatsApp ordering.
+- **[Developer Portfolio](https://bassey-james-portfolio.vercel.app/)** · A Next.js portfolio showcasing selected web and software projects.
 
 ##  Connect With Me
 [Connect with me on LinkedIn](https://www.linkedin.com/in/james-bassey-262601431/)
